@@ -8,7 +8,7 @@ review records) goes in [agent-workflow/](../agent-workflow/README.md), not here
 |---|---|---|
 | [workflows/](workflows/core-workflow.md) | The core workflow: PRD → PLAN → TASK → IMPLEMENTATION, with human checkpoints | Read it once; follow it for every piece of work |
 | `templates/` | Starting structures for PRD, PLAN, TASK and a bounded task, plus the IMPLEMENTATION review checklist | Copy a template into `agent-workflow/` and fill it in. A template is not itself a work product |
-| `prompts/` | Prompts a human runs deliberately: fresh-session handoff and agent guidance review | Paste them into your AI chat when the situation calls for them |
+| [prompts/](prompts/README.md) | The AAM Prompt Pack: prompts a human runs deliberately, currently fresh-session handoff and agent guidance review | Check the [prompts index](prompts/README.md) for when to use each one, then paste it into your AI chat |
 
 ## What `.aam/` is not
 

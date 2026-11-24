@@ -36,7 +36,8 @@ read files in your repository.
 │   │   ├── TASK-template.md
 │   │   ├── bounded-task-template.md
 │   │   └── IMPLEMENTATION-checklist.md
-│   └── prompts/
+│   └── prompts/                       ← the AAM Prompt Pack
+│       ├── README.md                  ← which prompt to use when
 │       ├── fresh-session-handoff.md
 │       └── agent-guidance-review-prompts.md
 └── agent-workflow/                    ← your own PRDs, PLANs and TASKs go here
@@ -51,6 +52,7 @@ read files in your repository.
 | [TASK-template.md](.aam/templates/TASK-template.md) | Delegate one bounded task with context, constraints and verification |
 | [bounded-task-template.md](.aam/templates/bounded-task-template.md) | A short brief plus a read-only gap check before any edits |
 | [IMPLEMENTATION-checklist.md](.aam/templates/IMPLEMENTATION-checklist.md) | The human review before anything merges, with an evidence-based verdict |
+| [prompts/README.md](.aam/prompts/README.md) | The AAM Prompt Pack index: every prompt, when to use it and where it fits in the workflow |
 | [fresh-session-handoff.md](.aam/prompts/fresh-session-handoff.md) | Move work to a fresh conversation without losing verified context |
 | [agent-guidance-review-prompts.md](.aam/prompts/agent-guidance-review-prompts.md) | Review existing agent instructions one approved change at a time |
 

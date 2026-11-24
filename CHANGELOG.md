@@ -4,6 +4,14 @@ All notable changes to this repository are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and the repository uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- `.aam/prompts/README.md`: the AAM Prompt Pack index. It lists every prompt
+  in `.aam/prompts/`, when to use it and where it fits in the core workflow.
+  The prompts themselves are unchanged.
+
 ## [2.0.0] — 2026-11-19
 
 ### Added
